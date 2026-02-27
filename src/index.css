@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 150 10% 97%;
+    --foreground: 160 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 30% 10%;
+
+    --primary: 160 60% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 150 15% 92%;
+    --secondary-foreground: 160 30% 15%;
+
+    --muted: 150 10% 94%;
+    --muted-foreground: 160 10% 45%;
+
+    --accent: 40 90% 55%;
+    --accent-foreground: 40 90% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 12% 89%;
+    --input: 150 12% 89%;
+    --ring: 160 60% 38%;
+
+    --radius: 0.75rem;
+
+    --chart-food: 0 75% 60%;
+    --chart-groceries: 30 80% 55%;
+    --chart-transport: 200 70% 50%;
+    --chart-fuel: 280 60% 55%;
+    --chart-shopping: 320 70% 55%;
+    --chart-entertainment: 45 90% 50%;
+    --chart-bills: 160 60% 40%;
+    --chart-rent: 210 50% 45%;
+    --chart-health: 350 65% 55%;
+    --chart-education: 250 55% 55%;
+    --chart-others: 160 10% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 160 20% 7%;
+    --foreground: 150 10% 95%;
+    --card: 160 18% 10%;
+    --card-foreground: 150 10% 95%;
+    --popover: 160 18% 10%;
+    --popover-foreground: 150 10% 95%;
+    --primary: 160 55% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 160 15% 15%;
+    --secondary-foreground: 150 10% 90%;
+    --muted: 160 12% 14%;
+    --muted-foreground: 150 8% 55%;
+    --accent: 40 85% 50%;
+    --accent-foreground: 40 90% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 160 12% 16%;
+    --input: 160 12% 16%;
+    --ring: 160 55% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-sm border border-border/50 shadow-sm;
+  }
+  .summary-highlight {
+    @apply bg-primary/10 border border-primary/20 text-primary;
+  }
+}
